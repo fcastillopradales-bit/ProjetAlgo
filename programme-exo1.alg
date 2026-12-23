@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="//comparaison des deux nombres saisis" texte=""/>
+    <description courant="AFFICHER x" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2para="" F2etat="inactif" F2lignes=""/>
@@ -30,6 +30,7 @@
                     <item algoitem="SINON" code="9#sinon">
                         <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
                         <item algoitem="AFFICHER &quot;les 2 nombres sont eguaux&quot;" code="4#les 2 nombres sont eguaux#0"/>
+                        <item algoitem="AFFICHER x" code="3#x#0#pasliste"/>
                         <item algoitem="FIN_SINON" code="11#finsinon"/>
                     </item>
                 </item>
