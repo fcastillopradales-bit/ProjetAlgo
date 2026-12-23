@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="FIN_SINON" texte=""/>
+    <description courant="AFFICHER &quot;entrez un nombre y&quot;" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2para="" F2etat="inactif" F2lignes=""/>
@@ -12,7 +12,9 @@
         <item algoitem="y EST_DU_TYPE NOMBRE" code="1#NOMBRE#y"/>
     </item>
     <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+        <item algoitem="AFFICHER &quot;entrez un nombre x&quot;" code="4#entrez un nombre x#0"/>
         <item algoitem="LIRE x" code="2#x#pasliste"/>
+        <item algoitem="AFFICHER &quot;entrez un nombre y&quot;" code="4#entrez un nombre y#0"/>
         <item algoitem="LIRE y" code="2#y#pasliste"/>
         <item algoitem="SI (x>y) ALORS" code="6#x>y">
             <item algoitem="DEBUT_SI" code="7#debutsi"/>
