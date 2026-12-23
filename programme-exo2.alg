@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER somme" texte=""/>
+    <description courant="i PREND_LA_VALEUR i+1" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2para="" F2etat="inactif" F2lignes=""/>
@@ -19,6 +19,7 @@
         <item algoitem="TANT_QUE (i&lt;=n) FAIRE" code="15#i&lt;=n">
             <item algoitem="DEBUT_TANT_QUE" code="16#debuttantque"/>
             <item algoitem="somme PREND_LA_VALEUR somme+i" code="5#somme#somme+i#pasliste"/>
+            <item algoitem="i PREND_LA_VALEUR i+1" code="5#i#i+1#pasliste"/>
             <item algoitem="FIN_TANT_QUE" code="17#fintantque"/>
         </item>
         <item algoitem="AFFICHER somme" code="3#somme#0#pasliste"/>
