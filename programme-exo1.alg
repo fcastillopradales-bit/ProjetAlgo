@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER y" texte=""/>
+    <description courant="FIN_SINON" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2para="" F2etat="inactif" F2lignes=""/>
@@ -20,7 +20,16 @@
             <item algoitem="FIN_SI" code="8#finsi"/>
             <item algoitem="SINON" code="9#sinon">
                 <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
-                <item algoitem="AFFICHER y" code="3#y#0#pasliste"/>
+                <item algoitem="SI (x&lt;y) ALORS" code="6#x&lt;y">
+                    <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                    <item algoitem="AFFICHER y" code="3#y#0#pasliste"/>
+                    <item algoitem="FIN_SI" code="8#finsi"/>
+                    <item algoitem="SINON" code="9#sinon">
+                        <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
+                        <item algoitem="AFFICHER &quot;les 2 nombres sont eguaux&quot;" code="4#les 2 nombres sont eguaux#0"/>
+                        <item algoitem="FIN_SINON" code="11#finsinon"/>
+                    </item>
+                </item>
                 <item algoitem="FIN_SINON" code="11#finsinon"/>
             </item>
         </item>
